@@ -1,0 +1,1 @@
+[Axiomatic_Design_of_an_automatic_card_dealing_robo.pdf](https://github.com/user-attachments/files/23150509/Axiomatic_Design_of_an_automatic_card_dealing_robo.pdf)
